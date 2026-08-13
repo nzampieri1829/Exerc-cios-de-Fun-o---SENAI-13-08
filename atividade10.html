@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>att 10</title>
+</head>
+<body>
+    <script>
+//         Exercício 10 – Média do aluno
+// Crie uma função responsável por calcular a média de duas notas.
+// Depois, crie outra função responsável por verificar a situação do aluno.
+
+// Considere:
+
+// Média igual ou superior a 6: aprovado;
+// Média inferior a 6: reprovado.
+
+// As duas notas deverão ser informadas pelo usuário.
+     
+     function media(nota1, nota2){
+        var resultado = (nota1 + nota2) / 2
+        alert("MÉDIA:" + resultado)
+     }
+
+     function verificar(media){
+        if(resultado >=6){
+            alert("Aprovado!")
+        } 
+        else if (resultado< 6) {
+            alert("Reprovado")
+        }
+     }
+
+     var nota1 = Number(prompt("Digite a nota 1:"))
+     var nota2 = Number(prompt("Digite a nota 2: "))
+     media(nota1,nota2)
+     verificar(media)
+    </script>
+    
+</body>
+</html>

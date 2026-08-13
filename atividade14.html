@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>att 14</title>
+</head>
+<body>
+    <script>
+//         Exercício 14 – Quantidade de números pares
+// Crie uma lista contendo pelo menos oito números diferentes.
+// Depois, crie uma função que percorra toda a lista e descubra quantos números pares existem.
+// Ao final, apresente a quantidade encontrada.
+
+    function pares(lista){
+        var listapares = []
+        lista.forEach(function(item){
+            if(item % 2 == 0)
+            listapares.push(item)
+        })
+            alert("A lista é: " + lista + "e os números pares da lista são: " + listapares)
+
+    }
+
+    lista = [5,11,10,8,20,12,30,6]
+    pares(lista)
+    
+    </script>
+    
+</body>
+</html>

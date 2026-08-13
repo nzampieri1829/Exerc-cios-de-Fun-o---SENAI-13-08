@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>att 15</title>
+</head>
+<body>
+    <script>
+//         Exercício 15 – Soma dos números de uma lista
+// Crie uma lista contendo pelo menos cinco números.
+// Crie uma função responsável por percorrer a lista e somar todos os valores existentes nela.
+// Ao final, apresente o total da soma.
+    
+     function somar(lista){
+        var soma = 0 
+        lista.forEach(function(numeros){
+            soma = soma + numeros
+        })
+        alert("A soma da lista: " + lista + "é de: " + soma)
+     }
+
+     lista = [10,10,10,10,10]
+     somar(lista)
+    </script>
+    
+</body>
+</html>
