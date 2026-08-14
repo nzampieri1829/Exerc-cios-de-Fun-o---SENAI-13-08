@@ -7,59 +7,33 @@
 </head>
 <body>
     <script>
-//         Exercício 09 – Calculadora
-// Desenvolva uma calculadora utilizando funções.
-// O programa deverá solicitar dois números ao usuário e 
-// permitir que ele escolha uma das seguintes operações:
-
-// Soma;
-// Subtração;
-// Multiplicação;
-// Divisão.
-
-// Crie uma função diferente para cada operação.
-// Depois da escolha do usuário, execute a função correspondente e apresente o resultado.
-
-      
        function soma(num1, escolha, num2){
             if(escolha == "soma"){
                var soma = num1 + num1
                alert("A soma é: " + soma)
         }}
-        
-
         function subtracao(num1, escolha, num2){
             if(escolha == "subtração"){
                var subtracao = num1 - num2
                alert("A subtração é: " + subtracao)
         }}
-
         function multiplicacao(num1, escolha, num2){
             if(escolha == "multiplicação"){
                var multiplicacao = num1 * num2 
                alert("A multiplicação é: " + multiplicacao)
         }}
-
         function divisao(num1, escolha, num2){
              if(escolha == "divisão"){
                 var divisao = num1 / num2
                 alert("A divisão é: " + divisao)
         }}
-
         var num1 = Number(prompt("Digite um número: "))
-        var escolha = prompt("escolha uma das seguintes operações: soma,subtração,multiplicação OU divisão.")
+        var escolha = prompt("escolha uma das operações: soma, subtração, multiplicação ou divisão.")
         var num2 = Number(prompt("Digite outro número: "))
-
         soma(num1, escolha, num2)
         subtracao(num1, escolha, num2)
         multiplicacao(num1, escolha, num2)
         divisao(num1, escolha, num2)
-
-
-
-     
-
-
     </script>
     
 </body>

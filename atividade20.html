@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>att 20</title>
+</head>
+<body>
+    <script>
+        var produtos = [20, 35, 50, 15, 80];
+var totalCompra = 0;
+var desconto = 0;
+var totalFinal = 0;
+
+function calcularTotal(lista) {
+    lista.forEach(function(preco) {
+        totalCompra = totalCompra + preco;
+    });
+}
+
+function calcularDesconto() {
+    if (totalCompra >= 100) {
+        desconto = totalCompra * 0.10;
+    }
+}
+
+calcularTotal(produtos);
+calcularDesconto();
+
+totalFinal = totalCompra - desconto;
+
+console.log("Total da compra: R$ " + totalCompra);
+console.log("Desconto: R$ " + desconto);
+console.log("Total final: R$ " + totalFinal);
+    </script>
+    
+</body>
+</html>
